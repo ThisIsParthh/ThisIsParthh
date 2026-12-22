@@ -14,12 +14,9 @@ I am an E&TC engineering student focused on practical embedded systems, firmware
 
 | Project | Area | Details |
 |---|---|---|
-| [BJT Curve Tracer](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/bjt-curve-tracer) | Embedded electronics | Arduino Nano, ADC/PWM, signal conditioning, GLCD |
-| [ESP32-CAM Surveillance System](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/esp32-cam-surveillance) | IoT / embedded vision | ESP32-CAM-based monitoring prototype |
-| [Yagi-Uda Antenna Design](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/yagi-uda-antenna) | RF / MATLAB | 3-element antenna simulation at 300 MHz |
-| [Power Electronics Protection](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/power-electronics-protection) | Power electronics | Protection and thermal-management study |
-| [CMOS OR Gate](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/cmos-or-gate) | CMOS digital design | NOR-based OR implementation and delay analysis |
-| [2-bit Synchronous Counter](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/2-bit-synchronous-counter) | Digital design | CMOS flip-flop counter simulated in LTspice |
+| [BJT Curve Tracer](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/bjt-curve-tracer)| Embedded electronics | Arduino Nano, ADC/PWM, signal conditioning, GLCD |
+| [ESP32-CAM Surveillance System](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/esp32-cam-surveillance)| IoT / embedded vision | ESP32-CAM-based monitoring prototype |
+| [Yagi-Uda Antenna Design](https://github.com/ThisIsParthh/embedded-systems-portfolio/tree/main/projects/yagi-uda-antenna)| RF / MATLAB | 3-element antenna simulation at 300 MHz |
 
 ## Technical interests
 
